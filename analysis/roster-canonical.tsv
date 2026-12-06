@@ -1,0 +1,342 @@
+compile/dollar.c	dodollar	void dodollar(void)	35	36	843	809
+compile/eval.c	operator	static int operator(void)	40	41	119	80
+compile/eval.c	comperror	void comperror(short err)	121	122	174	54
+compile/eval.c	atom	void atom(void)	180	181	297	118
+compile/eval.c	eval	void eval(void)	303	304	399	97
+compile/parse.c	write_fmt	static void write_fmt(void)	37	38	94	58
+compile/parse.c	parse2eq	static int parse2eq(const u_char *ptr)	96	97	151	56
+compile/parse.c	parse_read_var	static short parse_read_var(int star)	153	154	237	85
+compile/parse.c	parse_close	void parse_close(void)	239	240	257	19
+compile/parse.c	parse_do	void parse_do(int runtime)	259	260	377	119
+compile/parse.c	parse_goto	void parse_goto(int runtime)	379	380	434	56
+compile/parse.c	parse_hang	void parse_hang(void)	436	437	458	23
+compile/parse.c	parse_if	void parse_if(long i)	460	461	486	27
+compile/parse.c	parse_job	void parse_job(int runtime)	488	489	587	100
+compile/parse.c	parse_kill	void parse_kill(void)	589	590	661	73
+compile/parse.c	parse_lock	void parse_lock(void)	663	664	761	99
+compile/parse.c	parse_merge	void parse_merge(void)	763	764	853	91
+compile/parse.c	parse_new	void parse_new(void)	855	856	959	105
+compile/parse.c	parse_open	void parse_open(void)	961	962	1050	90
+compile/parse.c	parse_read	void parse_read(void)	1052	1053	1135	84
+compile/parse.c	parse_set	void parse_set(void)	1137	1138	1290	154
+compile/parse.c	parse_use	void parse_use(void)	1292	1293	1351	60
+compile/parse.c	parse_write	void parse_write(void)	1353	1354	1412	60
+compile/parse.c	parse_xecute	void parse_xecute(void)	1414	1415	1451	38
+compile/parse.c	parse	void parse(void)	1457	1458	2068	612
+compile/routine.c	routine	short routine(int runtime)	54	55	311	258
+compile/routine.c	Compile_Routine	int Compile_Routine(mvar *rou, mvar *src, u_char *stack)	322	323	749	428
+compile/var.c	localvar	short localvar(void)	63	64	209	147
+symbol/new.c	ST_New	short ST_New(int count, var_u *list)	36	37	65	30
+symbol/new.c	ST_NewAll	short ST_NewAll(int count, var_u *list)	71	72	151	81
+symbol/new.c	ST_Restore	void ST_Restore(ST_newtab *newtab)	157	158	234	78
+symbol/new.c	ST_ConData	short ST_ConData(const mvar *var, u_char *data)	240	241	249	10
+symbol/util.c	FixData	static void FixData(const ST_data *old, ST_data *new, int count)	46	47	76	31
+symbol/util.c	ST_Hash	static short ST_Hash(var_u var)	82	83	99	18
+symbol/util.c	ST_Free	static void ST_Free(var_u var)	105	106	134	30
+symbol/util.c	ST_Init	void ST_Init(void)	140	141	154	15
+symbol/util.c	ST_Locate	static short ST_Locate(var_u var)	160	161	174	15
+symbol/util.c	ST_LocateIdx	short ST_LocateIdx(int idx)	180	181	196	17
+symbol/util.c	ST_Create	short ST_Create(var_u var)	202	203	228	27
+symbol/util.c	ST_RemDp	static void ST_RemDp(ST_data *dblk, ST_depend *prev, ST_depend *dp, mvar *mvardr)	234	235	252	19
+symbol/util.c	ST_Kill	short ST_Kill(mvar *var)	258	259	326	69
+symbol/util.c	ST_Get	int ST_Get(mvar *var, u_char *buf)	332	333	341	10
+symbol/util.c	ST_Set	int ST_Set(mvar *var, const cstring *data)	347	348	488	142
+symbol/util.c	ST_Data	short ST_Data(mvar *var, u_char *buf)	501	502	609	109
+symbol/util.c	ST_Order	short ST_Order(mvar *var, u_char *buf, int dir)	615	616	708	94
+symbol/util.c	ST_Query	short ST_Query(mvar *var, u_char *buf, int dir)	714	715	779	66
+symbol/util.c	ST_GetAdd	int ST_GetAdd(mvar *var, cstring **add)	781	782	834	54
+symbol/util.c	ST_QueryD	int ST_QueryD(mvar *var, u_char *buf)	837	838	884	48
+symbol/util.c	ST_KillAll	short ST_KillAll(int count, var_u *keep)	887	888	909	23
+symbol/util.c	ST_SymAtt	short ST_SymAtt(var_u var)	917	918	924	8
+symbol/util.c	ST_SymDet	void ST_SymDet(int count, short *list)	930	931	952	23
+symbol/util.c	ST_SymSet	short ST_SymSet(short pos, const cstring *data)	965	966	993	29
+symbol/util.c	ST_SymKill	short ST_SymKill(short pos)	996	997	1020	25
+symbol/util.c	ST_Dump	short ST_Dump(void)	1023	1024	1365	343
+symbol/util.c	ST_DumpV	short ST_DumpV(mvar *global)	1368	1369	1439	72
+xcall/xcall.c	Xcall_wait	short Xcall_wait(char *ret_buffer, cstring *arg1, const cstring *arg2)	113	114	149	37
+xcall/xcall.c	Xcall_signal	short Xcall_signal(char *ret_buffer, cstring *pid, cstring *sig)	155	156	174	20
+xcall/xcall.c	Xcall_host	short Xcall_host(char *ret_buffer, cstring *name, cstring *arg)	190	191	287	98
+xcall/xcall.c	Xcall_file	short Xcall_file(char *ret_buffer, cstring *file, cstring *attr)	310	311	364	55
+xcall/xcall.c	Xcall_debug	short Xcall_debug(char *ret_buffer, cstring *arg, cstring *dummy)	367	368	432	66
+xcall/xcall.c	findNextChar	static char *findNextChar(char ch, char *filename)	447	448	458	12
+xcall/xcall.c	isPatternMatch	static int isPatternMatch(const char *pattern, char *filename)	468	469	508	41
+xcall/xcall.c	Xcall_directory	short Xcall_directory(char *ret_buffer, const cstring *file, cstring *dummy)	511	512	603	93
+xcall/xcall.c	Xcall_errmsg	short Xcall_errmsg(char *ret_buffer, cstring *err, cstring *dummy)	606	607	630	25
+xcall/xcall.c	Xcall_opcom	short Xcall_opcom(char *ret_buffer, cstring *msg, const cstring *device)	633	634	643	11
+xcall/xcall.c	Xcall_spawn	short Xcall_spawn(char *ret_buffer, cstring *cmd, const cstring *type)	646	647	705	60
+xcall/xcall.c	Xcall_version	short Xcall_version(char *ret_buffer, cstring *dummy1, cstring *dummy2)	711	712	717	7
+xcall/xcall.c	Xcall_zwrite	short Xcall_zwrite(char *ret_buffer, cstring *tmp, cstring *dummy)	723	724	740	18
+xcall/xcall.c	Xcall_e	short Xcall_e(char *ret_buffer, cstring *istr, cstring *STR_mask)	753	754	863	111
+xcall/xcall.c	Xcall_paschk	short Xcall_paschk(char *ret_buffer, const cstring *user, cstring *pwd)	1597	1598	1669	73
+xcall/xcall.c	Xcall_v	int Xcall_v(char *ret_buffer, cstring *lin, cstring *col)	1673	1674	1686	14
+xcall/xcall.c	crcgen	static void crcgen(void)	1691	1692	1716	26
+xcall/xcall.c	Xcall_x	int Xcall_x(char *ret_buffer, cstring *str, const cstring *flag)	1719	1720	1745	27
+xcall/xcall.c	Xcall_xrsm	short Xcall_xrsm(char *ret_buffer, cstring *str, cstring *dummy)	1755	1756	1777	23
+xcall/xcall.c	Xcall_setenv	short Xcall_setenv(char *ret_buffer, cstring *env, const cstring *value)	1784	1785	1806	23
+xcall/xcall.c	Xcall_getenv	int Xcall_getenv(char *ret_buffer, const cstring *env, cstring *dummy)	1809	1810	1819	11
+xcall/xcall.c	Xcall_fork	short Xcall_fork(char *ret_buffer, cstring *dummy1, cstring *dummy2)	1827	1828	1836	10
+util/error.c	UTIL_strerror	u_short UTIL_strerror(int err, u_char *buf)	191	192	212	22
+util/error.c	panic	void panic(const char *msg)	214	215	264	51
+util/key.c	UTIL_Key_Build	short UTIL_Key_Build(cstring *src, u_char *dest, u_char nul_ok)	36	37	115	80
+util/key.c	UTIL_Key_Extract	short UTIL_Key_Extract(const u_char *key, u_char *str, int *cnt)	127	128	197	71
+util/key.c	UTIL_String_Key	short UTIL_String_Key(u_char *key, u_char *str, int max_subs)	205	206	245	41
+util/key.c	UTIL_Key_Last	int UTIL_Key_Last(const mvar *var)	247	248	263	17
+util/key.c	UTIL_String_Mvar	short UTIL_String_Mvar(mvar *var, u_char *str, int max_subs)	271	272	337	67
+util/key.c	UTIL_MvarFromCStr	short UTIL_MvarFromCStr(cstring *src, mvar *var)	344	345	484	141
+util/key.c	UTIL_Key_KeyCmp	int UTIL_Key_KeyCmp(const u_char *key1, const u_char *key2, int kleng1, int kleng2)	491	492	505	15
+util/key.c	UTIL_Key_Cmp	int UTIL_Key_Cmp(const u_char *key1, const u_char *key2, int kleng1, int kleng2)	512	513	520	9
+util/key.c	UTIL_Key_Chars_In_Subs	int UTIL_Key_Chars_In_Subs(char *Key, int keylen, int maxsubs, int *subs, char *KeyBuffer)	529	530	554	26
+util/lock.c	failed	static int failed(lck_add *pctx)	50	51	76	27
+util/lock.c	UTIL_String_Lock	static short UTIL_String_Lock(locktab *var, u_char *str)	82	83	136	55
+util/lock.c	UTIL_mvartolock	short UTIL_mvartolock(mvar *var, u_char *buf)	138	139	196	59
+util/lock.c	LCK_Combine	static short LCK_Combine(locktab *ptr)	198	199	222	25
+util/lock.c	LCK_Free	static short LCK_Free(locktab *ptr)	225	226	253	29
+util/lock.c	LCK_Insert	static locktab *LCK_Insert(int size)	256	257	310	55
+util/lock.c	LCK_Order	short LCK_Order(const cstring *ent, u_char *buf, int dir)	312	313	362	51
+util/lock.c	LCK_Get	short LCK_Get(const cstring *ent, u_char *buf)	364	365	408	45
+util/lock.c	LCK_Kill	short LCK_Kill(const cstring *ent)	410	411	452	43
+util/lock.c	LCK_Remove	void LCK_Remove(int job)	454	455	490	37
+util/lock.c	LCK_Old	short LCK_Old(int count, cstring *list, int to)	492	493	502	11
+util/lock.c	LCK_Add	short LCK_Add(int p_count, cstring *list, int p_to)	504	505	847	344
+util/lock.c	LCK_Sub	short LCK_Sub(int count, cstring *list)	849	850	925	77
+util/lock.c	Dump_ltd	void Dump_ltd(void)	928	929	983	56
+util/memory.c	mcopy	int mcopy(u_char *src, u_char *dst, int bytes)	36	37	47	12
+util/memory.c	ncopy	short ncopy(u_char **src, u_char *dst, int runtime)	53	54	226	174
+util/memory.c	CleanJob	void CleanJob(int job)	233	234	291	59
+util/routine.c	Routine_Hash	static int Routine_Hash(var_u routine)	34	35	56	23
+util/routine.c	Routine_Combine	static void Routine_Combine(rbd *pointer)	58	59	75	18
+util/routine.c	Routine_Free	static void Routine_Free(rbd *pointer)	77	78	155	79
+util/routine.c	Routine_Collect	static void Routine_Collect(time_t off)	157	158	176	20
+util/routine.c	Routine_Find	static rbd *Routine_Find(u_int size)	178	179	235	58
+util/routine.c	Routine_Init	void Routine_Init(int vol)	238	239	256	19
+util/routine.c	Routine_Attach	rbd *Routine_Attach(var_u routine)	259	260	384	126
+util/routine.c	Routine_Detach	void Routine_Detach(rbd *pointer)	386	387	396	11
+util/routine.c	Routine_Delete	void Routine_Delete(var_u routine, int vol, int uci)	399	400	418	20
+util/routine.c	Dump_rbd	void Dump_rbd(void)	421	422	472	52
+util/share.c	UTIL_Share	int UTIL_Share(char *dbfile, int flags)	40	41	55	16
+util/share.c	SemOp	short SemOp(int sem_num, int numb)	64	65	112	49
+database/buffer.c	Get_block	short Get_block(u_int blknum)	74	75	161	88
+database/buffer.c	New_block	short New_block(void)	175	176	216	42
+database/buffer.c	Get_GBDs	void Get_GBDs(int greqd)	226	227	296	71
+database/buffer.c	Get_GBD	void Get_GBD(void)	308	309	391	84
+database/buffer.c	Free_GBD	void Free_GBD(gbd *free)	400	401	421	22
+database/daemon.c	daemon_check	static void daemon_check(void)	50	51	72	23
+database/daemon.c	do_write	static void do_write(void)	80	81	131	52
+database/daemon.c	do_free	static void do_free(u_int gb)	139	140	168	30
+database/daemon.c	do_zot	static int do_zot(u_int gb)	176	177	285	110
+database/daemon.c	do_garb	static void do_garb(void)	294	295	308	15
+database/daemon.c	do_dismount	static void do_dismount(void)	316	317	410	95
+database/daemon.c	do_daemon	static void do_daemon(void)	418	419	517	100
+database/daemon.c	DB_Daemon	int DB_Daemon(int slot, int vol)	525	526	644	120
+database/get.c	Get_data	int Get_data(int dir)	46	47	185	140
+database/ic.c	ic_bits	static void ic_bits(u_int block, int flag, u_int points_at)	57	58	101	45
+database/ic.c	ic_block	static u_int ic_block(u_int block, u_int points_at, u_char *kin, var_u global)	112	113	376	265
+database/ic.c	ic_full	static void ic_full(void)	384	385	453	70
+database/ic.c	ic_map	void ic_map(int flag)	461	462	560	100
+database/ic.c	DB_ic	int DB_ic(int vol, int block)	569	570	611	43
+database/kill.c	Kill_data	short Kill_data(void)	39	40	378	340
+database/locate.c	Locate	short Locate(u_char *key)	47	48	66	20
+database/locate.c	Locate_next	short Locate_next(void)	77	78	96	20
+database/main.c	Copy2local	static short Copy2local(const mvar *var)	65	66	97	33
+database/main.c	DB_Get	int DB_Get(const mvar *var, u_char *buf)	106	107	138	33
+database/main.c	DB_Set	int DB_Set(const mvar *var, cstring *data)	147	148	187	41
+database/main.c	DB_Data	short DB_Data(const mvar *var, u_char *buf)	196	197	257	62
+database/main.c	DB_Kill	short DB_Kill(const mvar *var)	265	266	319	55
+database/main.c	DB_Order	short DB_Order(const mvar *var, u_char *buf, int dir)	329	330	399	71
+database/main.c	DB_Query	short DB_Query(mvar *var, u_char *buf, int dir)	409	410	489	81
+database/main.c	DB_QueryD	short DB_QueryD(mvar *var, u_char *buf)	500	501	548	49
+database/main.c	DB_GetLen	int DB_GetLen(const mvar *var, int lock, u_char *buf)	563	564	598	36
+database/main.c	DB_Free	int DB_Free(int vol)	606	607	621	16
+database/main.c	DB_Expand	short DB_Expand(int vol, u_int vsiz)	630	631	663	34
+database/main.c	DB_Dismount	int DB_Dismount(int vol)	671	672	682	12
+database/main.c	DB_StopJournal	void DB_StopJournal(int vol, u_char action)	691	692	706	16
+database/main.c	DB_GetFlags	int DB_GetFlags(const mvar *var)	714	715	738	25
+database/main.c	DB_SetFlags	int DB_SetFlags(const mvar *var, int flags)	747	748	800	54
+database/main.c	DB_Compress	short DB_Compress(mvar *var, int flags)	809	810	907	99
+database/mount.c	DB_Mount	short DB_Mount(char *file, int vol, u_int gmb, u_int rmb)	47	48	323	277
+database/rekey.c	Set_key	static short Set_key(u_int ptr_blk, int this_level)	39	40	329	291
+database/rekey.c	Add_rekey	short Add_rekey(u_int block, int level)	337	338	349	13
+database/rekey.c	Re_key	short Re_key(void)	357	358	394	38
+database/rekey.c	Un_key	void Un_key(void)	402	403	525	124
+database/set.c	Set_data	int Set_data(cstring *data)	98	99	536	439
+database/uci.c	DB_UCISet	short DB_UCISet(int vol, int uci, var_u name)	41	42	108	68
+database/uci.c	DB_UCIKill	short DB_UCIKill(int vol, int uci)	117	118	170	54
+database/util.c	Insert	short Insert(u_char *key, const cstring *data)	46	47	142	97
+database/util.c	Queit	void Queit(void)	151	152	173	23
+database/util.c	Garbit	void Garbit(u_int blknum)	182	183	197	16
+database/util.c	Free_block	void Free_block(u_int blknum)	206	207	226	21
+database/util.c	Used_block	void Used_block(u_int blknum)	238	239	253	16
+database/util.c	Tidy_block	void Tidy_block(void)	264	265	287	24
+database/util.c	Copy_data	void Copy_data(gbd *fptr, int fidx)	299	300	382	84
+database/util.c	Align_record	void Align_record(void)	391	392	398	8
+database/util.c	Compress1	short Compress1(void)	406	407	551	146
+database/util.c	ClearJournal	void ClearJournal(int vol)	560	561	627	68
+database/util.c	DoJournal	void DoJournal(jrnrec *jj, cstring *data)	637	638	668	32
+database/util.c	Dump_gbd	void Dump_gbd(void)	671	672	730	60
+database/view.c	DB_ViewGet	gbd *DB_ViewGet(u_int vol, u_int block)	37	38	52	16
+database/view.c	DB_ViewPut	void DB_ViewPut(u_int vol, gbd *ptr)	60	61	87	28
+database/view.c	DB_ViewRel	void DB_ViewRel(u_int vol, gbd *ptr)	95	96	116	22
+init/create.c	init_create	int init_create(u_int blocks, u_int bsize, u_int map, const char *volnam, const char *env, char *file, int unsecured)	52	53	253	202
+init/rsm.c	main	int main(int argc, char **argv)	38	39	181	144
+init/run.c	ser	static void ser(int t)	62	63	74	13
+init/run.c	controlc	static void controlc(void)	76	77	93	18
+init/run.c	init_run	int init_run(char *file, const char *env, char *cmd)	101	102	573	473
+init/start.c	init_start	int init_start(char *file, u_int jobs, u_int gmb, u_int rmb, u_int addmb, int unsecured)	52	53	472	421
+init/util.c	help	void help(void)	42	43	75	34
+init/util.c	info	void info(char *file)	78	79	220	143
+init/util.c	shutdown	void shutdown(char *file)	223	224	346	124
+runtime/attn.c	attention	short attention(void)	44	45	96	53
+runtime/attn.c	DoInfo	void DoInfo(void)	99	100	131	33
+runtime/attn.c	ForkIt	int ForkIt(int cft)	145	146	268	124
+runtime/attn.c	SchedYield	void SchedYield(u_char sleep)	271	272	291	21
+runtime/debug.c	Debug_off	void Debug_off(void)	44	45	54	11
+runtime/debug.c	Debug_on	short Debug_on(cstring *param)	66	67	226	161
+runtime/debug.c	Debug	short Debug(int savasp, int savssp, int dot)	233	234	472	240
+runtime/func.c	Dascii1	short Dascii1(u_char *ret_buffer, cstring *expr)	56	57	59	4
+runtime/func.c	Dascii2	short Dascii2(u_char *ret_buffer, cstring *expr, int posn)	61	62	67	7
+runtime/func.c	Dchar	short Dchar(u_char *ret_buffer, int i)	73	74	80	8
+runtime/func.c	Ddata	short Ddata(u_char *ret_buffer, mvar *var, int update)	83	84	89	7
+runtime/func.c	Dextract	int Dextract(u_char *ret_buffer, cstring *expr, int start, int stop)	92	93	109	18
+runtime/func.c	Dfind2	int Dfind2(u_char *ret_buffer, const cstring *expr1, const cstring *expr2)	112	113	115	4
+runtime/func.c	Dfind3	int Dfind3(u_char *ret_buffer, const cstring *expr1, const cstring *expr2, int start)	117	118	120	4
+runtime/func.c	Dfind3x	int Dfind3x(const cstring *expr1, const cstring *expr2, int start)	122	123	139	18
+runtime/func.c	Dfnumber2	int Dfnumber2(u_char *ret_buffer, const cstring *numexp, const cstring *code)	158	159	386	229
+runtime/func.c	Dfnumber3	int Dfnumber3(u_char *ret_buffer, cstring *numexp, const cstring *code, int rnd)	388	389	403	16
+runtime/func.c	Dget1	int Dget1(u_char *ret_buffer, mvar *var)	406	407	417	12
+runtime/func.c	Dget2	int Dget2(u_char *ret_buffer, mvar *var, cstring *expr)	419	420	442	24
+runtime/func.c	Dincrement1	short Dincrement1(u_char *ret_buffer, mvar *var)	445	446	457	13
+runtime/func.c	Dincrement2	short Dincrement2(u_char *ret_buffer, mvar *var, cstring *numexpr)	460	461	508	49
+runtime/func.c	Djustify2	int Djustify2(u_char *ret_buffer, cstring *expr, int size)	511	512	524	14
+runtime/func.c	Djustify3	int Djustify3(u_char *ret_buffer, cstring *expr, int size, int round)	527	528	632	106
+runtime/func.c	Dlength1	short Dlength1(u_char *ret_buffer, const cstring *expr)	635	636	638	4
+runtime/func.c	Dlength2x	static int Dlength2x(const cstring *expr, const cstring *delim)	640	641	660	21
+runtime/func.c	Dlength2	short Dlength2(u_char *ret_buffer, const cstring *expr, const cstring *delim)	662	663	665	4
+runtime/func.c	Dname1	short Dname1(u_char *ret_buffer, mvar *var)	668	669	671	4
+runtime/func.c	Dname2	short Dname2(u_char *ret_buffer, mvar *var, int sub)	673	674	677	5
+runtime/func.c	Dorder1	short Dorder1(u_char *ret_buffer, mvar *var)	680	681	683	4
+runtime/func.c	Dorder2	short Dorder2(u_char *ret_buffer, mvar *var, int dir)	685	686	721	37
+runtime/func.c	Dpiece2	int Dpiece2(u_char *ret_buffer, cstring *expr, const cstring *delim)	724	725	727	4
+runtime/func.c	Dpiece3	int Dpiece3(u_char *ret_buffer, cstring *expr, const cstring *delim, int i1)	729	730	732	4
+runtime/func.c	Dpiece4	int Dpiece4(u_char *ret_buffer, cstring *expr, const cstring *delim, int i1, int i2)	734	735	786	53
+runtime/func.c	Dquery1	short Dquery1(u_char *ret_buffer, mvar *var)	789	790	792	4
+runtime/func.c	Dquery2	short Dquery2(u_char *ret_buffer, mvar *var, int dir)	794	795	812	19
+runtime/func.c	Drandom	short Drandom(u_char *ret_buffer, int seed)	815	816	824	10
+runtime/func.c	Dreverse	int Dreverse(u_char *ret_buffer, cstring *expr)	827	828	834	8
+runtime/func.c	Dstack1	short Dstack1(u_char *ret_buffer, int level)	857	858	860	4
+runtime/func.c	Dstack1x	short Dstack1x(u_char *ret_buffer, int level, int job)	862	863	893	32
+runtime/func.c	Dstack2	int Dstack2(u_char *ret_buffer, int level, cstring *code)	895	896	898	4
+runtime/func.c	Dstack2x	int Dstack2x(u_char *ret_buffer, int level, cstring *code, int job)	900	901	1020	121
+runtime/func.c	Dtext	int Dtext(u_char *ret_buffer, cstring *str)	1026	1027	1184	159
+runtime/func.c	Dtranslate2	int Dtranslate2(u_char *ret_buffer, cstring *expr1, const cstring *expr2)	1187	1188	1192	6
+runtime/func.c	Dtranslate3	int Dtranslate3(u_char *ret_buffer, cstring *expr1, const cstring *expr2, cstring *expr3)	1194	1195	1216	23
+runtime/func.c	Dview	int Dview(u_char *ret_buffer, int chan, int loc, int size, cstring *value)	1219	1220	1272	54
+runtime/func.c	DSetextract	int DSetextract(u_char *tmp, cstring *cptr, mvar *var, int i1, int i2)	1275	1276	1306	32
+runtime/func.c	DSetpiece	int DSetpiece(u_char *tmp, cstring *cptr, mvar *var, cstring *dptr, int i1, int i2)	1309	1310	1399	91
+runtime/math.c	roundit	static void roundit(char *a, int digits)	54	55	110	57
+runtime/math.c	g_sqrt	static int g_sqrt(char *a)	113	114	160	48
+runtime/math.c	root	static int root(char *a, int n)	163	164	255	93
+runtime/math.c	runtime_add	short runtime_add(char *a, char *b)	258	259	513	256
+runtime/math.c	runtime_mul	short runtime_mul(char *a, char *b)	516	517	753	238
+runtime/math.c	runtime_div	short runtime_div(char *uu, char *v, short typ)	763	764	1167	405
+runtime/math.c	runtime_power	short runtime_power(char *a, char *b)	1170	1171	1373	204
+runtime/math.c	runtime_comp	short runtime_comp(char *s, char *t)	1376	1377	1414	39
+runtime/mvar.c	getvol	static short getvol(const cstring *vol)	32	33	51	20
+runtime/mvar.c	getuci	static short getuci(const cstring *uci, int vol)	53	54	69	17
+runtime/mvar.c	buildmvar	short buildmvar(mvar *var, int nul_ok, int asp)	78	79	158	81
+runtime/pattern.c	pminmax	static void pminmax(cstring *str, int *min, int *max)	46	47	155	110
+runtime/pattern.c	pattern	static short pattern(cstring *a, cstring *b)	158	159	515	358
+runtime/pattern.c	patmat	short patmat(cstring *str, cstring *code)	517	518	642	126
+runtime/run.c	run	int run(int savasp, int savssp)	47	48	3569	3523
+runtime/ssvn.c	priv	static int priv(void)	58	59	61	4
+runtime/ssvn.c	SS_Norm	short SS_Norm(mvar *var)	63	64	169	107
+runtime/ssvn.c	SS_Get	int SS_Get(mvar *var, u_char *buf)	171	172	849	679
+runtime/ssvn.c	SS_Set	short SS_Set(mvar *var, cstring *data)	851	852	1204	354
+runtime/ssvn.c	SS_Data	short SS_Data(mvar *var, u_char *buf)	1206	1207	1283	78
+runtime/ssvn.c	SS_Kill	short SS_Kill(mvar *var)	1285	1286	1469	185
+runtime/ssvn.c	SS_Order	short SS_Order(mvar *var, u_char *buf, int dir)	1471	1472	1650	180
+runtime/util.c	cstringtoi	int cstringtoi(cstring *str)	35	36	106	72
+runtime/util.c	cstringtob	int cstringtob(const cstring *str)	108	109	130	23
+runtime/util.c	ltocstring	u_short ltocstring(u_char *buf, long n)	132	133	154	23
+runtime/util.c	ultocstring	u_short ultocstring(u_char *buf, u_long n)	156	157	173	18
+runtime/util.c	Set_Error	int Set_Error(int err, cstring *user, cstring *space)	179	180	257	79
+runtime/util.c	short_version	int short_version(u_char *ret_buffer, int i)	259	260	268	10
+runtime/util.c	sys_version	int sys_version(u_char *ret_buffer)	270	271	300	31
+runtime/util.c	current_time	time_t current_time(short local)	302	303	327	26
+runtime/var.c	Vecode	int Vecode(u_char *ret_buffer)	49	50	68	20
+runtime/var.c	Vetrap	int Vetrap(u_char *ret_buffer)	71	72	85	15
+runtime/var.c	Vhorolog	short Vhorolog(u_char *ret_buffer)	88	89	97	10
+runtime/var.c	Vkey	short Vkey(u_char *ret_buffer)	100	101	106	7
+runtime/var.c	Vreference	short Vreference(u_char *ret_buffer)	109	110	117	9
+runtime/var.c	Vsystem	short Vsystem(u_char *ret_buffer)	120	121	127	8
+runtime/var.c	Vx	short Vx(u_char *ret_buffer)	130	131	135	6
+runtime/var.c	Vy	short Vy(u_char *ret_buffer)	138	139	143	6
+runtime/var.c	Vset	int Vset(mvar *var, cstring *cptr)	153	154	233	81
+seqio/device.c	SQ_Device_Read_TTY	static int SQ_Device_Read_TTY(int did, u_char *readbuf, int tout)	56	57	94	39
+seqio/device.c	SQ_Device_Open	int SQ_Device_Open(char *device, int op)	104	105	141	38
+seqio/device.c	SQ_Device_Write	int SQ_Device_Write(int did, u_char *writebuf, int nbytes)	149	150	156	8
+seqio/device.c	SQ_Device_Read	int SQ_Device_Read(int did, u_char *readbuf, int tout)	165	166	176	12
+seqio/file.c	SQ_File_Open	int SQ_File_Open(char *file, int op)	52	53	86	35
+seqio/file.c	SQ_File_Write	int SQ_File_Write(int fid, u_char *writebuf, int nbytes)	94	95	101	8
+seqio/file.c	SQ_File_Read	int SQ_File_Read(int fid, u_char *readbuf)	109	110	124	16
+seqio/pipe.c	createPipe	static int createPipe(char *pipe)	53	54	64	12
+seqio/pipe.c	SQ_Pipe_Open	int SQ_Pipe_Open(char *pipe, int op)	80	81	104	25
+seqio/pipe.c	SQ_Pipe_Close	int SQ_Pipe_Close(int pid, char *pipe)	115	116	140	26
+seqio/pipe.c	SQ_Pipe_Write	int SQ_Pipe_Write(int pid, u_char *writebuf, int nbytes)	152	153	167	16
+seqio/pipe.c	SQ_Pipe_Read	int SQ_Pipe_Read(int pid, u_char *readbuf, int tout)	175	176	217	43
+seqio/seqio.c	checkBytestr	static int checkBytestr(const char *bytestr)	137	138	141	5
+seqio/seqio.c	checkNbytes	static int checkNbytes(int nbytes)	151	152	155	5
+seqio/seqio.c	checkCstring	static int checkCstring(const cstring *cstr)	166	167	176	11
+seqio/seqio.c	getObjectType	static int getObjectType(char *object)	191	192	225	35
+seqio/seqio.c	getObjectMode	static int getObjectMode(int fd)	227	228	254	28
+seqio/seqio.c	getModeCategory	static int getModeCategory(int mode)	256	257	263	8
+seqio/seqio.c	isChan	static int isChan(int chan)	269	270	273	5
+seqio/seqio.c	isChanFree	static int isChanFree(int chan)	294	295	298	5
+seqio/seqio.c	checkAsciiChars	static int checkAsciiChars(const cstring *cstr)	310	311	325	16
+seqio/seqio.c	getBitMask	static IN_Term getBitMask(cstring *cstr, IN_Term in_term)	331	332	346	16
+seqio/seqio.c	setOptionsBitMask	static int setOptionsBitMask(int options, int bit, int flag)	352	353	360	9
+seqio/seqio.c	getOperation	static int getOperation(const cstring *op)	368	369	456	89
+seqio/seqio.c	getErrorMsg	static void getErrorMsg(int errnum, char  *errmsg)	494	495	497	4
+seqio/seqio.c	signalCaught	static int signalCaught(SQ_Chan *c)	499	500	511	13
+seqio/seqio.c	initFORK	static void initFORK(forktab *f)	547	548	551	5
+seqio/seqio.c	initSERVER	static int initSERVER(int chan, u_int size)	560	561	580	21
+seqio/seqio.c	openSERVER	static int openSERVER(int chan, const char *oper)	591	592	625	35
+seqio/seqio.c	acceptSERVER	static int acceptSERVER(int chan, int tout)	640	641	772	133
+seqio/seqio.c	closeSERVERClient	static int closeSERVERClient(int chan)	778	779	803	26
+seqio/seqio.c	closeSERVER	static int closeSERVER(int chan)	810	811	852	43
+seqio/seqio.c	objectWrite	static int objectWrite(int chan, char *writebuf, int nbytes)	862	863	937	76
+seqio/seqio.c	readFILE	static int readFILE(int chan, u_char *buf, int maxbyt)	960	961	1017	58
+seqio/seqio.c	readTCP	static int readTCP(int chan, u_char *buf, int maxbyt, int tout)	1025	1026	1126	102
+seqio/seqio.c	readPIPE	static int readPIPE(int chan, u_char *buf, int maxbyt, int tout)	1134	1135	1205	72
+seqio/seqio.c	readTERM	static int readTERM(int chan, u_char *buf, int maxbyt, int tout)	1216	1217	1627	412
+seqio/seqio.c	initObject	static int initObject(int chan, int type)	1636	1637	1715	80
+seqio/seqio.c	SQ_Init	short SQ_Init(void)	1724	1725	1800	77
+seqio/seqio.c	SQ_Open	short SQ_Open(int chan, cstring *object, const cstring *op, int tout)	1823	1824	1966	144
+seqio/seqio.c	SQ_Use	short SQ_Use(int chan, cstring *interm, const cstring *outerm, int par)	1983	1984	2137	155
+seqio/seqio.c	SQ_Close	short SQ_Close(int chan)	2143	2144	2201	59
+seqio/seqio.c	SQ_Write	int SQ_Write(cstring *writebuf)	2210	2211	2242	33
+seqio/seqio.c	SQ_WriteStar	short SQ_WriteStar(u_char c)	2250	2251	2274	25
+seqio/seqio.c	SQ_WriteFormat	int SQ_WriteFormat(int count)	2297	2298	2386	90
+seqio/seqio.c	SQ_Read	int SQ_Read(u_char *buf, int tout, int maxbyt)	2397	2398	2458	62
+seqio/seqio.c	SQ_ReadStar	short SQ_ReadStar(int *result, int timeout)	2473	2474	2518	46
+seqio/seqio.c	SQ_Flush	short SQ_Flush(void)	2525	2526	2555	31
+seqio/seqio.c	SQ_Device	int SQ_Device(u_char *buf)	2573	2574	2644	72
+seqio/seqio.c	SQ_Force	short SQ_Force(const cstring *device, const cstring *msg)	2651	2652	2677	27
+seqio/signal.c	signalHandler	static void signalHandler(int sig)	49	50	52	4
+seqio/signal.c	setSignal	int setSignal(int sig, int flag)	63	64	83	21
+seqio/signal.c	setSignals	int setSignals(void)	94	95	141	48
+seqio/socket.c	SQ_Socket_Create	int SQ_Socket_Create(int nonblock)	70	71	96	27
+seqio/socket.c	SQ_Socket_Bind	int SQ_Socket_Bind(int sid, u_short port)	103	104	131	29
+seqio/socket.c	SQ_Socket_Listen	int SQ_Socket_Listen(int sid)	138	139	146	9
+seqio/socket.c	SQ_Socket_Accept	int SQ_Socket_Accept(int sid, int tout)	154	155	177	24
+seqio/socket.c	SQ_Socket_Connect	int SQ_Socket_Connect(int sid, char *addr, u_short port)	185	186	218	34
+seqio/socket.c	SQ_Socket_Write	int SQ_Socket_Write(int sid, u_char *writebuf, int nbytes)	227	228	278	52
+seqio/socket.c	SQ_Socket_Read	int SQ_Socket_Read(int sid, u_char *readbuf, int tout)	280	281	313	34
+seqio/tcpip.c	SQ_Tcpip_Open_Server	static int SQ_Tcpip_Open_Server(const char *bind)	54	55	78	25
+seqio/tcpip.c	SQ_Tcpip_Open_Client	static int SQ_Tcpip_Open_Client(const char *conn)	86	87	118	33
+seqio/tcpip.c	SQ_Tcpip_Open	int SQ_Tcpip_Open(const char *bind, int op)	127	128	139	13
+seqio/tcpip.c	SQ_Tcpip_Accept	int SQ_Tcpip_Accept(int sid, int tout)	142	143	145	4
+seqio/tcpip.c	SQ_Tcpip_Write	int SQ_Tcpip_Write(int sid, u_char *writebuf, int nbytes)	148	149	151	4
+seqio/tcpip.c	SQ_Tcpip_Read	int SQ_Tcpip_Read(int sid, u_char *readbuf, int tout)	154	155	157	4
+seqio/util.c	getError	int getError(int type, int errnum)	60	61	80	21
+seqio/util.c	setSignalBitMask	void setSignalBitMask(int sig)	89	90	108	20
+seqio/util.c	seqioSelect	int seqioSelect(int sid, int type, int tout)	116	117	154	39
