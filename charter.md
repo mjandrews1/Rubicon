@@ -360,6 +360,18 @@ create repositories (403 scope); PI to create mjandrews1/rubicon
 agent pushes via connector. Register seed E-0001..E-0005 built,
 chain head c06d3eff26a7c375773bc8533526cb2e35b887b226bc27864662
 5fed1c0f7ba3 (register.md in this folder).
+UNBLOCKED 2026-12-06: repo created and genesis pushed
+(5ab03fae46e5c4a68ef8c5897e72db3662e7e3a6); T-2/T-3 artifacts
+committed at c5e85648156a922ba989a4a29f3305fd84e97307 with the
+regenerated tranches.txt. T-6 now awaits only the T-4 oracle
+build pins from the PI's fleet node.
+T-7 OPEN (2026-12-06, glass-box) - ISO standard pin (MDC X11.1-
+1995 copy: source, retrieval date, sha256) + clause index
+mapping the T-1 feature inventory to governing clauses. Blocks
+the first render, not the act.
+T-8 OPEN (2026-12-06, glass-box) - event-stream format spec (the
+unit-boundary trace hook in the render convention) + trace-matrix
+schema (R-GB3). Blocks the first render, not the act.
 
 ## Ruling amendment, 2026-12-05 (PI decision, supersedes R-D8)
 
@@ -368,6 +380,75 @@ released 2026-11-18) over the 3.4/3.5 line named in the original
 ruling. Deviation from the ruled 3.4/3.5 line is a deliberate
 amendment recorded here before the registration act; prereg
 v0.9's Ruby pin cell is filled with MRI 4.0.10.
+
+## PI Rulings round 4 (2026-12-06, GLASS-BOX GOAL EXPANSION)
+
+The PI expanded the product goal (stated 2026-12-06): the Ruby M
+interpreter does things RSM is not designed to do. It is possible
+to see how Rubicon is interpreting M code (an M debugger, in the
+PI's words); to see what Ruby is doing as it runs the M
+interpreter; the software knows how to look at the corresponding
+Dafny code and the Java Dafny emitted in the proof process; at
+the corresponding C code in the RSM codebase; and at the
+relevant, governing portions of the ISO standard for M. The
+product becomes a GLASS BOX: a cross-artifact traceability spine
+keyed on the binding unit, with panes for M-level execution,
+Ruby-level execution, Dafny spec, emitted Java, C provenance,
+and the governing ISO clauses.
+
+R-GB1 ARCHITECTURE (PI ruling 2026-12-06): BOTH, DRAWN THIN. The
+engine's own obligation is a standardized EVENT STREAM emitted at
+defined observation points (unit boundaries above all); the
+glass-box views — the M debugger and the Ruby-runtime view — are
+TOOLING rendered from the events, BESIDE the engine, exactly as
+the rules engine is tooling. Instrumentation is opt-in and
+SIDE-EFFECT-FREE on the compared surface: with instrumentation
+off, stdout/exit codes/final global state are byte-exact per
+R-D4; with instrumentation on, that run is OUTSIDE the compared
+surface.
+
+R-GB2 ISO PANE PIN (PI ruling 2026-12-06): the normative document
+is the MDC-distributed ANSI/MDC X11.1-1995 (free copy) — the
+standard the pinned subject itself claims to conform to
+(subject pin above). ISO/IEC 11756:1999 is the ISO twin of the
+same standard, cited as such. The exact copy is PINNED (source,
+retrieval date, file sha256) when the clause index is built
+(T-7); excerpts are quoted within copyright care; the CLAUSE
+INDEX maps every feature of the T-1 extension inventory
+(commands, $FUNCTIONS, special variables, ssvns, operators,
+strata S1-S18) to its governing clauses.
+
+R-GB3 TRACE MATRIX (PI ruling 2026-12-06): ALL 342 UNITS, EVERY
+PANE THAT EXISTS per unit. (a) C provenance — file, header,
+startline, openline, endline, from roster-canonical.tsv — for
+every unit; (b) Ruby render location — file, unit entry/exit,
+render shape — for every unit; (c) Dafny spec + emitted Java
+where they exist (core-eligible units and the dispatch engine);
+(d) governing ISO clauses at feature level via the clause index.
+A pane that does not exist for a unit is marked N/A honestly,
+never silently omitted. The matrix FILLS AT RENDER TIME, never
+backfilled (the C-001/C-002 lesson by construction).
+
+R-GB4 HONEST BOUNDARY EXTENDED (agent-recorded consequence of
+the ruling package; amendable by dated PI note): every glass-box
+view LABELS the epistemic status of what it shows — VERIFIED
+(the Dafny artifact), TESTED (the Ruby render's correspondence,
+by property + differential tests), INSTRUMENTED (a debug view
+of a run) — and never implies a proof covers a unit that only
+has tested correspondence (the C-018 lesson applied to
+observability).
+
+CONSEQUENCES RECORDED (2026-12-06): the equivalence study is
+UNAFFECTED — prereg v0.9, E1, the corpus, and the byte-exact
+criterion stand; the glass-box surface is declared OUTSIDE the
+compared surface. Two new tasks open, parallel with T-4,
+neither blocking the T-6 registration act, both blocking the
+first render: T-7 ISO standard pin + clause index; T-8
+event-stream format spec (the render-convention trace hook) +
+trace-matrix schema. The render convention gains a
+unit-boundary trace hook so every render is born instrumentable
+(drawn thin: the engine emits events, no view logic in the
+engine).
 
 ## Relationship to prior planning docs
 
