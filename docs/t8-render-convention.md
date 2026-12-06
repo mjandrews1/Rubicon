@@ -1,10 +1,12 @@
 # T-8: engine event stream, trace matrix, and the Ruby render convention (DRAFT v0.1)
 
-Status: DRAFT for PI ratification. Blocks the first render (per
-E-0009). Authored under R-GB1/R-GB3 (T-8) and R-PR4/R-PR7 (render
-policy). On PI ratification: a register entry records the
-ratification and this document becomes binding v1.0; until then
-nothing here binds.
+Status: RATIFIED v1.0 (PI en-bloc approval 2026-12-06 UTC,
+register E-0010). Binding for rendering. The open questions'
+proposed defaults were ratified as proposed (JSONL;
+RUBICON_TRACE path verbatim; types deferred to a post-first-
+tranche decision). The trace matrix (section 2) was seeded at
+this ratification: trace/matrix.tsv, 342 PENDING rows, in the
+same commit.
 
 ## 1. Engine event stream (R-GB1: drawn thin)
 

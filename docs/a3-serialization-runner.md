@@ -1,13 +1,12 @@
 # A3: global-state serialization harness + corpus runner (DRAFT v0.1)
 
-Status: DRAFT for PI ratification (Track A item A3). This
-document fixes the EXACT BYTE SYNTAX that prereg section 4
-(adopted as drafted, R-D4/R-PR5) left "fixed at this
-registration", and designs the corpus runner the PI executes on
-`container`. On ratification: a register entry records it, the
-syntax becomes the E1 comparison basis, and mass corpus
-generation (Track C3) may proceed. Nothing here binds until
-ratified.
+Status: RATIFIED v1.0 (PI en-bloc approval 2026-12-06 UTC,
+register E-0010). The byte syntax in section 1 is now the
+FIXED E1 comparison basis per prereg section 4. Mass corpus
+generation (Track C3) proceeds once B2 stands up (the
+routine-load mechanism and the per-batch-volume cleanup are
+verified there). Proposed defaults ratified as proposed
+(per-batch volume with ^$GLOBAL cleanup; 10s timeout cap).
 
 ## 1. Serialization byte syntax (the prereg section 4 fix)
 

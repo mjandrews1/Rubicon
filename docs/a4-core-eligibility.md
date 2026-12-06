@@ -1,11 +1,10 @@
 # A4: Dafny core-eligibility criteria (DRAFT v0.1, for PI ruling)
 
-Status: DRAFT, fills the open part of D-5 (per-unit
-core-eligibility criteria; Study 1 DAF-exemption taxonomy as
-the starting point; correspondence testing protocol). This
-one needs a PI RULING, not just ratification: it defines the
-E5 denominator's basis. On ruling: a register entry records it
-and the criteria bind at each unit's render-time decision.
+Status: RULED (PI en-bloc approval 2026-12-06 UTC, register
+E-0010), filling the open part of D-5. The criteria C1-C5, the
+exemption taxonomy, render-time per-tranche eligibility
+decisions, and the three-way correspondence protocol BIND from
+the first rendered tranche.
 
 ## 1. What a "core" is
 
