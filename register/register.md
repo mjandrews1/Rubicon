@@ -53,3 +53,17 @@ author: agent (verified)
 prev: f4d340f95b85595d73eceb98d1ec6b8589476f7cd5b9244c0d88305ad29b6844
 sha256: 34cb5c6134fce6f1f6eb034a61eba34d3d235179893c2fee6a233596ff9a5c41
 text: GLASS-BOX GOAL EXPANSION (PI ruling, charter round 4, commit 9a410b8b294ef1e2e9e4108b4eb60eb3b24fd1f5): R-GB1 drawn-thin event-stream architecture (the engine emits unit-boundary events; views are tooling beside the engine; instrumentation opt-in, side-effect-free, OUTSIDE the compared surface); R-GB2 ISO pane pinned to the MDC-distributed ANSI/MDC X11.1-1995 free copy (ISO/IEC 11756:1999 cited as its ISO twin); R-GB3 trace matrix ALL 342 units, every pane that exists, N/A marked honestly, filled at render time never backfilled; R-GB4 epistemic labels VERIFIED/TESTED/INSTRUMENTED on every view (agent-recorded consequence, amendable by dated PI note). Equivalence study UNAFFECTED: prereg E1, corpus, and byte-exact criterion stand. New tasks T-7 (ISO standard pin + clause index) and T-8 (event-stream spec + trace-matrix schema): block the FIRST RENDER, not the registration act.
+
+## E-0008
+timestamp: 2026-12-06T02:06:00Z
+author: agent (verified)
+prev: 34cb5c6134fce6f1f6eb034a61eba34d3d235179893c2fee6a233596ff9a5c41
+sha256: 51fda9d270650a3f76bceee99fe6239782e6cea5498f1e847090c615afe399fc
+text: T-4 ORACLE BUILD EXECUTED (PI on fleet node `container`, ~2026-12-06T01:55Z): default GNUmakefile build of RSM v1.83.1 (commit ad679d0e9d82558daa930d87d35ca36833b7dff6), clean (50 compiles + link, no warnings), no dbver override. PINS (prereg section 5): gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0; kernel Linux container 7.0.0-44-generic #44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov 6 02:38:04 UTC 2026 x86_64 GNU/Linux; oracle binary rsm sha256 1210209002f37901c7ba6a547601802bc97bac5b88c164351109033398722b64; build log committed at register/oracle-build.log, sha256 0c2faa472acd6a317d045cd225a38552b304ef91d6d22ecfc1c94461b9860308, byte-verified against the build host's tee copy. SMOKE TEST PASSED: volume RUBICON (4 KiB blocks, 1007 blocks, MGR UCI), environment 4 jobs / 64 MiB global buffers / 16 MiB routine space, rsm -x 'W "T4",! HALT' printed T4, clean shutdown via rsm -k. Recipe flag correction (smoke uses -x, not -e; -V is the version flag) recorded in docs/oracle-build-recipe.md.
+
+## E-0009
+timestamp: 2026-12-06T02:07:00Z
+author: PI (recorded by agent)
+prev: 51fda9d270650a3f76bceee99fe6239782e6cea5498f1e847090c615afe399fc
+sha256: 311148bd1caeb7cd95ddab90752a9274ea6f1a03982f1291b3177e01f6be7b5b
+text: REGISTRATION ACT (PI, act DATED 2026-12-05, America/Chicago; UTC 2026-12-06): prereg v0.9 ratified as THE REGISTRATION with pins filled (prereg/prereg-v0.9.md, this act commit); charter act entry records the act. Tranche schedule RATIFIED per R-PR7: analysis/tranches.txt sha256 614647f3560451285ff623466ae9bddd5599685ea83b1402eb1c6e4278f1e01f (the corrected regeneration; superseded 0f3d0901 defective per E-0006). Toolchain pins: Ruby MRI 4.0.10 (amended R-D8); Dafny 4.11.0 (R-D5); JDK OpenJDK 25 LTS (PI pin at the act, supersedes proposed 21; exact build string to be recorded at installation). Oracle pins per E-0008. RENDERING OPENS per prereg section 8 order of work, tranche by tranche deepest-first (T17 to T0), SCC members as units, rolling claim-verified gate per unit BEFORE any translated claim enters this ledger.

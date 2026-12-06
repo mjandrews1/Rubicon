@@ -365,6 +365,14 @@ UNBLOCKED 2026-12-06: repo created and genesis pushed
 committed at c5e85648156a922ba989a4a29f3305fd84e97307 with the
 regenerated tranches.txt. T-6 now awaits only the T-4 oracle
 build pins from the PI's fleet node.
+T-4 DONE (2026-12-06) - oracle build EXECUTED by the PI on
+`container`: pins filled in prereg section 5 (gcc 15.2.0-16ubuntu1,
+kernel 7.0.0-44-generic x86_64, rsm sha256 1210209002f37901c7ba6a
+547601802bc97bac5b88c164351109033398722b64, smoke test T4);
+oracle-build.log committed (sha256 0c2faa472acd6a317d045cd225a3855
+2b304ef91d6d22ecfc1c94461b9860308). Register E-0008.
+T-6 EXECUTED (act dated 2026-12-05): prereg v0.9 ratified as THE
+REGISTRATION; see the Registration act section below.
 T-7 OPEN (2026-12-06, glass-box) - ISO standard pin (MDC X11.1-
 1995 copy: source, retrieval date, sha256) + clause index
 mapping the T-1 feature inventory to governing clauses. Blocks
@@ -449,6 +457,32 @@ trace-matrix schema. The render convention gains a
 unit-boundary trace hook so every render is born instrumentable
 (drawn thin: the engine emits events, no view logic in the
 engine).
+
+## Registration act EXECUTED (PI, dated 2026-12-05)
+
+The PI dated and ratified prereg v0.9 as THE REGISTRATION
+(act dated 2026-12-05, America/Chicago; UTC 2026-12-06),
+executed as the dated act commit to mjandrews1/rubicon
+together with register E-0008 (oracle build report) and
+E-0009 (the act entry). Pins at the act:
+- gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0.
+- Build host: Linux container 7.0.0-44-generic
+  #44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov 6 02:38:04 UTC 2026
+  x86_64 GNU/Linux (Ubuntu fleet node `container`).
+- Oracle binary rsm sha256
+  1210209002f37901c7ba6a547601802bc97bac5b88c164351109033398722b64.
+- oracle-build.log sha256
+  0c2faa472acd6a317d045cd225a38552b304ef91d6d22ecfc1c94461b9860308
+  (committed at register/oracle-build.log, byte-verified against
+  the build host's tee copy).
+- Smoke test PASSED: `rsm -x 'W "T4",! HALT'` printed T4.
+- JDK pin: OpenJDK 25 LTS (PI, at the act; supersedes the
+  proposed 21).
+- Tranche schedule ratified per R-PR7: analysis/tranches.txt,
+  sha256 614647f3560451285ff623466ae9bddd5599685ea83b1402eb1c6e4278f1e01f.
+T-4: DONE. T-6: DONE. RENDERING OPENS per prereg section 8
+order of work, tranche by tranche (deepest first), rolling
+claim-verified gates per unit.
 
 ## Relationship to prior planning docs
 

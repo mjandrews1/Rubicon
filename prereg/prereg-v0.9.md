@@ -1,9 +1,11 @@
 # Rubicon Pre-Registration — v0.9 candidate (for the registration act)
 
-Status: CANDIDATE. This document becomes THE REGISTRATION when
-the PI dates it, commits it to the Rubicon repository with a
-charter entry recording the act, and the R-PR4 oracle pins below
-are filled from the fleet-node build report. Candidate assembled
+Status: REGISTERED (THE REGISTRATION). PI act DATED 2026-12-05
+(America/Chicago; UTC 2026-12-06), executed as the dated act
+commit to the Rubicon repository with a charter act entry
+recording the act (register E-0009); the R-PR4 oracle pins below
+are FILLED from the fleet-node build report (register E-0008).
+Candidate assembled
 2026-12-06 from draft v0.1 (2026-12-05) plus the executed census
 inputs (T-1, T-2, T-3) and the D-9 bibliography seed. Every PI
 ruling incorporated is cited by its charter ruling id.
@@ -99,9 +101,22 @@ rules; device-level state EXCLUDED (globals only).
   -std=c11 -Wall -Wextra -Wpedantic -Wmissing-prototypes
   -fsigned-char -fwrapv, CPPFLAGS -Iinclude
   -D_FILE_OFFSET_BITS=64 -D_DEFAULT_SOURCE, LDLIBS -lcrypt -lm),
-  no dbver override. Exact pins [FILLED AT THE ACT from the
-  fleet build report]: gcc version ______; build host kernel
-  ______; oracle binary sha256 ______. -fwrapv is
+  no dbver override. Exact pins FILLED 2026-12-06 from the fleet
+  build report (node `container`, PI-executed build): gcc
+  version gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0; build host
+  kernel Linux container 7.0.0-44-generic #44-Ubuntu SMP
+  PREEMPT_DYNAMIC Fri Nov 6 02:38:04 UTC 2026 x86_64 GNU/Linux;
+  oracle binary sha256
+  1210209002f37901c7ba6a547601802bc97bac5b88c164351109033398722b64.
+  Full command lines recorded verbatim in oracle-build.log
+  (build log committed with the register; the actual compile
+  line also carries -MMD -Wall -Wextra -Wpedantic
+  -Wmissing-prototypes -O3 -DNDEBUG; NDEBUG defined, consistent
+  with the roster extractor's pinned pp-config). Smoke test
+  PASSED 2026-12-06 (volume RUBICON, 4 KiB/1007 blocks, MGR UCI;
+  environment 4 jobs / 64 MiB global / 16 MiB routine;
+  rsm -x 'W "T4",! HALT' printed T4; clean shutdown; recipe
+  flag corrected: M commands execute via -x, not -e). -fwrapv is
   translation-relevant: the render must match the DEFINED
   wrapping behavior, never reproduce C UB.
 - RUBY RUNTIME (R-D8, amended 2026-12-05): MRI 4.0.10 (PI
@@ -111,8 +126,9 @@ rules; device-level state EXCLUDED (globals only).
   verification gems pinned.
 - DAFNY (R-D5): version 4.11.0 (latest stable release,
   dafny-lang/dafny, verified 2026-12-06); extraction to Java;
-  JDK: an LTS release, pinned at the act (proposed: OpenJDK
-  21 LTS unless the PI names another).
+  JDK: OpenJDK 25 LTS (PI pin at the act, dated 2026-12-05;
+  supersedes the proposed 21; exact build string recorded in
+  the register at installation).
 - Render order (R-PR7): the 18-tranche dependency schedule of
   T-3 (deepest tranches first; SCC members rendered as units),
   ratified at the act with tranches.txt.
