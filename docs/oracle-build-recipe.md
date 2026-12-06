@@ -28,14 +28,35 @@ use `git clone` HEAD; use the verified tarball/commit).
 
     gcc --version | head -1                       # [1] exact gcc version
     uname -a                                       # [2] build host kernel
-    make -f GNUmakefile -n 2>/dev/null | grep -m1 'gcc'   # [3] exact command line
     sha256sum rsm                                  # [4] oracle binary sha256
-    ./rsm -e 'W "T4",! HALT' 2>/dev/null || ./rsm --version   # smoke test
+
+    # [3] exact command line (CORRECTED 2026-12-06): `make -n | grep gcc`
+    # prints NOTHING once the build is complete (everything up to date);
+    # the executed compile/link lines live in oracle-build.log - the log
+    # IS the pin. Record its sha256 alongside [4]:
+    sha256sum oracle-build.log
+
+    # Smoke test (CORRECTED 2026-12-06): M commands execute via -x, NOT
+    # -e (-e names the initial UCI environment in start mode; --version
+    # is not a flag; -V is the short version string). Executing M code
+    # requires a database volume and a started environment:
+    export RSM_DBFILE=~/rsm-main/rubicon-oracle.dat
+    ./rsm -v RUBICON -b 4 -s 1000 -e MGR          # one-time volume create
+    ./rsm -j 4 -g 64 -r 16                        # init + start environment
+    ./rsm -x 'W "T4",! HALT'                      # expect: T4
+    ./rsm -k                                      # shut down environment
 
 Report [1]-[4] in the chat; they become the R-PR4 pin entry in
 the register and prereg §5, recorded verbatim.
 
 ## Notes
+
+- RECIPE CORRECTION 2026-12-06 (build day): the original smoke line
+  used `-e` and `--version`, both wrong — the built binary's own help
+  (pasted from the build host) shows `-x` executes M commands and
+  `-V` prints the short version. The first build attempt's smoke step
+  therefore printed the help menu instead of running M code; corrected
+  above; the oracle build report register entry records the fix.
 
 - -fwrapv is load-bearing: it makes signed overflow WRAP (defined)
   in the oracle. The Ruby render must match that defined behavior

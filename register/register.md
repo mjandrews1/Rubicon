@@ -39,3 +39,17 @@ author: agent (verified)
 prev: fd9de8c7842212f937fd90da08339207722f199ae69fe1e5b98aea86beba7a0e
 sha256: c06d3eff26a7c375773bc8533526cb2e35b887b226bc278646625fed1c0f7ba3
 text: T-5 BIBLIOGRAPHY SEEDED (D-9): 12 entries, sections A-D, live-web verification recorded; update protocol appended. T-4 PREPARED: oracle-build-recipe.md staged for the PI-designated Ubuntu fleet node; Dafny 4.11.0 verified latest stable; Ruby pin pending PI choice (MRI 4.0.10 vs 3.4.13); gcc pin pending fleet build report.
+
+## E-0006
+timestamp: 2026-12-06T02:05:00Z
+author: agent (verified)
+prev: c06d3eff26a7c375773bc8533526cb2e35b887b226bc278646625fed1c0f7ba3
+sha256: f4d340f95b85595d73eceb98d1ec6b8589476f7cd5b9244c0d88305ad29b6844
+text: T-3 TRANCHES CORRECTION (deviation + recovery): the prior tranches.txt (sha256 0f3d0901b04745a324285ab49de78eeb5df84253be413d875b458a8e3ce01beb) carried tic_bits/tic_block/tic_full tab-merge transcription defects that also distorted the graph (the tic_* names matched no edges). REGENERATED from byte-verified roster-canonical.tsv (dde9a2d8d51ca2bcfc61ba11e4fa73d57654bf0eaa8053644dd8fb58d39a0119) + edges-final.tsv (cc2927e0fb0535105209ceaba5cfd4dd3d953a7fd7b95571fa713a653325ee2e) by UNMODIFIED analyze.py (d50b8746e8720ad5e769ce6e491457690d0e9503410eee657e7f240a4afa996b): canonical schedule sha256 614647f3560451285ff623466ae9bddd5599685ea83b1402eb1c6e4278f1e01f, commit c5e85648156a922ba989a4a29f3305fd84e97307; the superseded file is NOT committed as canonical. Corrected stats SUPERSEDE E-0004's T-3 figures: 1,018 internal edges (was 1,002), 10 self-recursive units (was 9), zero isolated units (ic_bits NOT isolated), T0 = main+signalHandler only, ic_full T4 / ic_block T5 / ic_bits T6, tranche LOC range 51-5,030. roster5.tsv (e5351fa88c1bcd6ef3130e1cc6976f5954c3a1dc2d48613afaf56855d7c0cbe4) and edges-final.tsv committed to analysis/ in the same commit.
+
+## E-0007
+timestamp: 2026-12-06T02:05:30Z
+author: agent (verified)
+prev: f4d340f95b85595d73eceb98d1ec6b8589476f7cd5b9244c0d88305ad29b6844
+sha256: 34cb5c6134fce6f1f6eb034a61eba34d3d235179893c2fee6a233596ff9a5c41
+text: GLASS-BOX GOAL EXPANSION (PI ruling, charter round 4, commit 9a410b8b294ef1e2e9e4108b4eb60eb3b24fd1f5): R-GB1 drawn-thin event-stream architecture (the engine emits unit-boundary events; views are tooling beside the engine; instrumentation opt-in, side-effect-free, OUTSIDE the compared surface); R-GB2 ISO pane pinned to the MDC-distributed ANSI/MDC X11.1-1995 free copy (ISO/IEC 11756:1999 cited as its ISO twin); R-GB3 trace matrix ALL 342 units, every pane that exists, N/A marked honestly, filled at render time never backfilled; R-GB4 epistemic labels VERIFIED/TESTED/INSTRUMENTED on every view (agent-recorded consequence, amendable by dated PI note). Equivalence study UNAFFECTED: prereg E1, corpus, and byte-exact criterion stand. New tasks T-7 (ISO standard pin + clause index) and T-8 (event-stream spec + trace-matrix schema): block the FIRST RENDER, not the registration act.
