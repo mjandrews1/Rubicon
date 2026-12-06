@@ -3,22 +3,39 @@
 Executed 2026-12-05/06 in the authorized folder
 `~/Projects/mumps-research/rsm-v1.83.1/` (extracted tarball of the
 pinned subject, RSM v1.83.1, commit ad679d0). All artifacts live in
-that folder; the server-side copies under /home/user/rubicon-t2t3/
-were WIPED by a sandbox reset (2026-12-06). Re-staged 2026-12-06 at
-/home/user/rubicon-genesis/analysis/ (byte-verified against the Mac
-originals: strip/extract3/extract4/callgraph/analyze/roster-canonical
-all match by char-level hash).
+that folder and are now committed in this repo under `analysis/`,
+byte-verified against the Mac originals (sha256 pins from the PI's
+Terminal): strip.awk, extract3.awk, extract4.awk, callgraph.awk,
+analyze.py, roster-canonical.tsv, roster5.tsv, edges-final.tsv.
 
-TRANSCRIPTION DEFECT FOUND AND CORRECTED (2026-12-06): the roster
-name `ic_bits` renders as `tic_bits` when the leading tab merges
-with the name in chat display; cat -A on the Mac is ground truth
-(^Iic_bits^I). The previous session's server transcription carried
-`tic_bits`, so the Mac `tranches.txt` T0 line (generated server-side
-by analyze.py from the transcribed roster) says `tic_bits`, as did
-this knowledge file. Roster, edges, and the C source all say
-`ic_bits`. tranches.txt must be REGENERATED from the byte-verified
-artifacts (or the name corrected) BEFORE the T-6 ratification, and
-the defect recorded in the register at the act.
+TRANSCRIPTION DEFECT FOUND, WIDER THAN FIRST THOUGHT, NOW
+CORRECTED BY REGENERATION (2026-12-06): the roster names `ic_bits`,
+`ic_block`, `ic_full` render as `tic_bits`/`tic_block`/`tic_full`
+when the leading tab merges with the name in chat display; cat -A
+on the Mac is ground truth (^Iic_bits^I). The previous session's
+server transcription carried the tic_* forms, so the Mac
+`tranches.txt` (generated server-side by analyze.py from the
+transcribed roster) carries all three tic_* names — and its graph
+was distorted, not just mislabeled: the tic_* names matched no
+edges in edges-final.tsv, so the three units were mis-tranched and
+the statistics undercounted.
+
+REGENERATED 2026-12-06: analyze.py UNMODIFIED (sha256 d50b8746)
+was re-run on the byte-verified `analysis/roster-canonical.tsv`
+(sha256 dde9a2d8) + `analysis/edges-final.tsv` (sha256 cc2927e0),
+producing the corrected `analysis/tranches.txt` (sha256
+614647f3), which SUPERSEDES the defective Mac tranches.txt
+(sha256 0f3d0901, 3 tic_* name lines, not committed as canonical).
+Consequences of the correction (defective → corrected):
+- internal edges 1,002 → **1,018** (16 recovered edges),
+- self-recursive units 9 → **10** (`ic_block` is self-recursive),
+- `ic_bits` is NOT isolated: **zero** isolated units (was "ic_bits
+  lone isolated"),
+- T0 = **main, signalHandler** only (ic_bits drops out of T0),
+- placements: `ic_full` → T4, `ic_block` → T5, `ic_bits` → T6,
+- fan-in deltas: SemOp 49→50, panic 25→26, UTIL_Key_KeyCmp 14→15.
+The defect and supersession are to be recorded in the register at
+the T-6 registration act.
 
 ## T-2 Binding unit roster — DONE
 
@@ -70,21 +87,22 @@ field references excluded) → `edges-final.tsv` (caller, callee,
 count). Graph analytics in Python (`analyze.py`, Tarjan SCC +
 condensation levels = Kahn tranches).
 
-RESULTS:
-- 1,002 internal edges (341 of 342 units have at least one internal
-  edge; `ic_bits` is the lone isolated unit).
-- 9 self-recursive units: atom, do_zot, parse, parse_kill, parse_new,
-  pminmax, runtime_power, ST_RemDp, ST_Restore.
+RESULTS (corrected regeneration, 2026-12-06):
+- **1,018 internal edges** (all 342 units have at least one internal
+  edge; zero isolated units).
+- **10 self-recursive units**: ST_RemDp, ST_Restore, atom, do_zot,
+  ic_block, parse, parse_kill, parse_new, pminmax, runtime_power.
 - 6 SCCs (cycles), all small: daemon family (DB_Daemon, daemon_check,
   do_daemon, do_free, do_garb, do_zot), eval family (atom, dodollar,
   eval, localvar, routine), (Dget1, Dget2, Dstack2x, SS_Get),
   (patmat, pattern), (root, runtime_power), (Debug, run).
-- **18 dependency tranches** (T0 roots: main, signalHandler,
-  ic_bits → T17 deepest: UTIL_Key_Extract). Full schedule: `tranches.txt`
-  (name, file, LOC per tranche). Tranche LOC ranges 51-5,295.
-- Fan-in hubs (render early + Dafny-core candidates): SemOp (49),
-  getError (48), current_time (28), panic (25), eval (21),
-  ltocstring (21), comperror (17), mcopy (17), UTIL_Key_KeyCmp (14),
+- **18 dependency tranches** (T0: main, signalHandler → T17 deepest:
+  UTIL_Key_Extract). ic_full → T4, ic_block → T5, ic_bits → T6.
+  Full schedule: `analysis/tranches.txt` (name, file, LOC per
+  tranche). Tranche LOC range 51 (T16) – 5,030 (T4); total 27,031.
+- Fan-in hubs (render early + Dafny-core candidates): SemOp (50),
+  getError (48), current_time (28), panic (26), eval (21),
+  ltocstring (21), comperror (17), mcopy (17), UTIL_Key_KeyCmp (15),
   Get_data (14).
 - `run` is the fan-out king: 155 callees.
 
@@ -98,10 +116,12 @@ the graph may under-count but not fabricate edges.
 Render order = deepest tranches first (T17 → T0), so callees exist
 before callers; within a tranche, order by file then LOC. SCC
 members must be rendered as a unit (they are mutually dependent).
-The proposed schedule is `tranches.txt`, to be ratified at the
-registration act (T-6) along with the prereg.
+The proposed schedule is `analysis/tranches.txt` (regenerated,
+sha256 614647f3), to be ratified at the registration act (T-6)
+along with the prereg.
 
 ## Remaining
 
-T-4 gcc pin (at registration), T-5 bibliography seeding, T-6
-registration act. Rendering opens only after T-6.
+T-4 gcc pin (at registration), T-6 registration act. T-5
+bibliography seeded (docs/bibliography.md). Rendering opens only
+after T-6.
