@@ -54,3 +54,19 @@ in $DATA/$GET/$NAME/$ORDER/$QUERY name context (compile/dollar.c);
 ^$GLOBAL extra nodes are two-subscript info entries
 (^$GLOBAL(name,"journal") etc., runtime/ssvn.c) and do not appear
 at the first-subscript level used for root enumeration.
+---
+
+## SUPERSEDED-BY-ORACLE ADDENDUM (2026-12-07, register E-0016)
+
+The hand-derived table above is SUPERSEDED for verification purposes.
+Per the A3 amendment (PI ruling Q1, register E-0016), the expected bytes
+are ORACLE-DERIVED (measured RSM output, $QUERY-reachable nodes only),
+and the instrument set is IN01..IN23 (IN23 added at v1.2). The
+authoritative expected-stream sha256 table now lives in the runner
+corpus/instrument/instrun.sh v1.2a (pins in register E-0016), verified
+23/23 on `container`. Deltas vs the hand-derived table: structural-root
+|NULL lines are emitted (13 cases), IN07/IN08/IN09 reflect the F2/F3/F4
+findings, IN10 canonical forms follow RSM storage (-.5, .5), IN17
+subscript renders quoted, IN13 value bytes ^K|S:"q", IN08 oracle stream
+is empty (null-subscript SET rejected, Z16). This file is retained
+unaltered as the historical hand-derivation record.
