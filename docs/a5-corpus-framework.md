@@ -1,11 +1,10 @@
-# A5: corpus authoring framework (DRAFT v0.1, for PI ratification)
+# A5: corpus authoring framework (RATIFIED v1.0)
 
-Status: DRAFT for PI ratification (Track A item A5, the last
-one). Everything here executes the ALREADY-REGISTERED corpus
-protocol (prereg section 3, R-PR2/R-PR3/R-PR6); the ratification
-points are the per-stratum quotas, the item rules, and the
-pilot-batch gate. On ratification: register entry; item
-authoring batches begin.
+Status: RATIFIED v1.0 (PI light ratification 2026-12-07 UTC,
+register E-0014: quotas + item rules + pilot-batch gate ratified
+as drafted at commit 52ccdf86, no amendments; any future change
+is a new register entry). Pilot-batch item authoring is now
+OPEN, gated on RUBSER instrument verification on `container`.
 
 ## 1. Strata and proposed quotas (total exactly 2,000; heavier
 ## accepted for interval precision; every stratum >= 25 per R-PR2)
